@@ -9,10 +9,10 @@ O **Suche** é um aplicativo voltado a promoção de eventos presenciais e virtu
 Para acessar o Pitch do projeto basta clicar [aqui](https://youtu.be/ODGUGrfZhhs).
 
 > ### Canvas
-Para acessar o Canvas do projeto basta clicar [aqui](https://drive.google.com/file/d/1ofLcUec9aIXkd4txFP0zCUVeH_03QXbV/view?usp=sharing).
+Para acessar o Canvas do projeto basta clicar [aqui](https://youtu.be/tx8dFuE_-A4).
 
 > ### Matriz de Avaliação de Valor
-Para acessar a Matriz de Avaliação de Valor basta clicar [aqui](https://drive.google.com/file/d/1-X1-vw1OeSPP_AoRoWen9QviTKgIF-BH/view?usp=sharing).
+Para acessar a Matriz de Avaliação de Valor basta clicar [aqui](https://youtu.be/GvZWsiEcDbk).
 
 ***
 
