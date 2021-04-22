@@ -14,6 +14,13 @@ Para acessar o Canvas do projeto basta clicar [aqui](https://youtu.be/tx8dFuE_-A
 > ### Matriz de Avaliação de Valor
 Para acessar a Matriz de Avaliação de Valor basta clicar [aqui](https://youtu.be/GvZWsiEcDbk).
 
+> ### Histórias de Usuário e Testes de Aceitação
+Para acessar as Histórias de Usuário e os Testes de Aceitação basta clicar [aqui](https://youtu.be/hzJVhTJ406M).
+
+> ### Protótipo
+Para acessar o Protótipo do Sistema basta clicar [aqui](https://youtu.be/7_CCNw-RBvM).
+
+
 ***
 
 ![Fim](https://i.imgur.com/B3wMZXc.png)
