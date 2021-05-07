@@ -20,14 +20,14 @@ Para acessar as Histórias de Usuário e os Testes de Aceitação basta clicar [
 > ### Protótipo
 Para acessar o Protótipo do Sistema basta clicar [aqui](https://youtu.be/7_CCNw-RBvM).
 
-> ### Métricas
-Para acessar as Métricas de Desempenho da codificação basta clicar [aqui](https://docs.google.com/document/d/1M2dKFaSEj6waSzyMmafF0tpDGLVlDfyA6pZYxLjk8Vo/edit?usp=sharing).
+> ### Métricas de Avaliação de Desempenho
+Para acessar as Métricas de Avaliação de Desempenho da codificação basta clicar [aqui](https://youtu.be/yr5Q5JV1nwo).
 
 > ### Modelo ER do Banco de Dados
-Para acessar o Modelo ER basta clicar [aqui](https://drive.google.com/file/d/1pBFl0ZCQj9XbTKZAp0NIOSZpc41Oa_MG/view?usp=sharing).
+Para acessar o Modelo ER basta clicar [aqui](https://youtu.be/G9r95Z_MV94).
 
 > ### Arquitetura do Sistema
-Para acessar o modelo da Arquitetura do Sistema basta clicar [aqui](https://docs.google.com/presentation/d/1kD6azf_v5143In5K3LYtIgjoV7pJBMke81UHBNew4To/edit?usp=sharing).
+Para acessar o modelo da Arquitetura do Sistema basta clicar [aqui](https://www.youtube.com/watch?v=WAN-uIYkVxE).
 
 
 ***
