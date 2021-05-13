@@ -29,6 +29,8 @@ Para acessar o Modelo ER basta clicar [aqui](https://drive.google.com/file/d/1pB
 > ### Arquitetura do Sistema
 Para acessar o modelo da Arquitetura do Sistema basta clicar [aqui](https://www.youtube.com/watch?v=WAN-uIYkVxE).
 
+> ### Tabela de Riscos
+Para acessar a Tabela de Riscos basta clicar [aqui](https://docs.google.com/spreadsheets/d/1PiFPfKvi8xvQWU10gnenIqGScoY3qd9TsJg-yEALEo0/edit?usp=sharing).
 
 ***
 
