@@ -1,1 +1,2 @@
-Welcome to the suche_app wiki!
+![Suche](https://i.imgur.com/YR8fRkP.png)
+
